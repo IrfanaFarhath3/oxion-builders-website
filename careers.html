@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers | OXION Builders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container">
+      <span><i class="fa-solid fa-clock"></i> Mon - Sat: 8:00 AM - 6:00 PM</span>
+      <span><i class="fa-solid fa-phone"></i> +91 99612 60369</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><span>OXION</span>Builders</a>
+      <button class="menu-toggle" type="button" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a class="active" href="careers.html">Careers</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero compact">
+      <img src="src/assets/images/home-interior.jpg" alt="Design workspace interior">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Careers</span>
+          <h1>Build your career on real project sites.</h1>
+          <p>Join OXION if you care about construction discipline, engineering coordination, client trust, and bringing drawings to life on site.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-filter-group>
+          <span class="section-kicker">Open positions</span>
+          <h2>Find your role.</h2>
+          <p class="lead">Filter by department and apply directly through the form below.</p>
+        </div>
+        
+        <div class="filters" data-filter-group>
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="design">Design</button>
+          <button class="filter-btn" type="button" data-filter="engineering">Engineering</button>
+          <button class="filter-btn" type="button" data-filter="management">Management</button>
+        </div>
+        
+        <div class="grid three" data-filter-group>
+          <article class="card card-body" data-category="engineering"><span class="label">Engineering</span><h3>Site Engineer</h3><p>Kozhikode, Kerala - Full time</p><a class="btn secondary" style="background:var(--navy);margin-top:16px;width:100%" href="#apply" onclick="selectPosition('Site Engineer')">Apply now</a></article>
+          <article class="card card-body" data-category="management"><span class="label">Management</span><h3>Project Manager</h3><p>Kozhikode, Kerala - Full time</p><a class="btn secondary" style="background:var(--navy);margin-top:16px;width:100%" href="#apply" onclick="selectPosition('Project Manager')">Apply now</a></article>
+          <article class="card card-body" data-category="design"><span class="label">Design</span><h3>Architect</h3><p>Kozhikode, Kerala - Full time</p><a class="btn secondary" style="background:var(--navy);margin-top:16px;width:100%" href="#apply" onclick="selectPosition('Architect')">Apply now</a></article>
+          <article class="card card-body" data-category="design"><span class="label">Design</span><h3>Interior Designer</h3><p>Kozhikode, Kerala - Full time</p><a class="btn secondary" style="background:var(--navy);margin-top:16px;width:100%" href="#apply" onclick="selectPosition('Interior Designer')">Apply now</a></article>
+          <article class="card card-body" data-category="engineering"><span class="label">Engineering</span><h3>Quantity Surveyor</h3><p>Kozhikode, Kerala - Full time</p><a class="btn secondary" style="background:var(--navy);margin-top:16px;width:100%" href="#apply" onclick="selectPosition('Quantity Surveyor')">Apply now</a></article>
+          <article class="card card-body" data-category="management"><span class="label">Management</span><h3>Construction Supervisor</h3><p>Kozhikode, Kerala - Full time</p><a class="btn secondary" style="background:var(--navy);margin-top:16px;width:100%" href="#apply" onclick="selectPosition('Construction Supervisor')">Apply now</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="apply">
+      <div class="container">
+        <div class="split">
+          <div>
+            <span class="section-kicker">Apply today</span>
+            <h2>Tell us where your craft belongs.</h2>
+            <p class="lead">Send a short application and our team will review your experience for the right project fit.</p>
+          </div>
+          <form class="card card-body form" id="job-application-form" data-google-sheet-form>
+            <div class="form-grid">
+              <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Enter your name" required></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="Enter your email" required></div>
+            </div>
+            <div class="form-grid">
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" placeholder="Enter your phone" required></div>
+              <div class="field"><label for="position">Position</label><select id="position" name="position" required><option value="">Select a position</option><option>Site Engineer</option><option>Project Manager</option><option>Architect</option><option>Interior Designer</option><option>Quantity Surveyor</option><option>Construction Supervisor</option></select></div>
+            </div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Share your experience"></textarea></div>
+            <input type="hidden" name="source" value="OXION Careers Website">
+            <p class="form-status" data-form-status aria-live="polite"></p>
+            <button class="btn primary" type="submit" style="width: 100%;">Submit application</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3><span>OXION</span>Builders</h3>
+          <p>Professional construction, architecture coordination, and project delivery for homes, villas, resorts, and commercial spaces.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="careers.html">Careers</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="mailto:info@oxionbuilders.com">info@oxionbuilders.com</a>
+            <a href="tel:+919961260369">+91 99612 60369</a>
+            <span>OXION Builders, Head Office<br>Near Hug A Mug, Beach Road<br>Kozhikode, Kerala</span>
+          </div>
+        </div>
+        <div>
+          <h4>Social</h4>
+          <div class="socials">
+            <a href="https://wa.me/919961260369" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://instagram.com/oxionbuilders" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2026 OXION Builders. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js"></script>
+</body>
+</html>
